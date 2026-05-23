@@ -1,7 +1,17 @@
-# Ignore datasets
-*.csv
+# Python
+__pycache__/
+*.pyc
 
-# Ignore data folders
+# Virtual env
+venv/
+.env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Large datasets
 data/
-/data/raw/
-/data/processed/
+
+# OS files
+.DS_Store
+Thumbs.db
