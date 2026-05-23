@@ -1,0 +1,7 @@
+# Ignore datasets
+*.csv
+
+# Ignore data folders
+data/
+phishing-intelligence/data/raw/
+phishing-intelligence/data/processed/
